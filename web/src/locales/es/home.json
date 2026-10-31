@@ -1,0 +1,86 @@
+{
+  "title": "Inicio",
+  "greeting": "Hola, {{name}}",
+  "subtitle": "Esto es lo que necesita tu atención hoy.",
+  "viewing": "Viendo como {{role}}",
+  "inbox": {
+    "title": "Bandeja de entrada",
+    "pending_one": "Tienes {{count}} tarea esperándote.",
+    "pending_many": "Tienes {{count}} tareas esperándote.",
+    "pending_other": "Tienes {{count}} tareas esperándote.",
+    "none": "Estás al día.",
+    "open": "Abrir bandeja"
+  },
+  "quickLinks": {
+    "title": "Accesos rápidos"
+  },
+  "team": {
+    "title": "Mi equipo",
+    "body": "Consulta a tus subordinados directos e indirectos y solicita cambios de puesto.",
+    "open": "Abrir mi equipo"
+  },
+  "hr": {
+    "title": "Acciones de RR. HH.",
+    "body": "Inicia una contratación o vigila los procesos en curso."
+  },
+  "system": {
+    "title": "Estado del sistema",
+    "api": "API",
+    "database": "Base de datos",
+    "ok": "Operativo",
+    "note": "Valores estáticos hasta que la API informe del estado real."
+  },
+  "announcements": {
+    "title": "Anuncios",
+    "a1": {
+      "title": "Te damos la bienvenida a {{appName}}",
+      "body": "Es un proyecto de aprendizaje. Todas las personas, cifras y documentos son ficticios."
+    },
+    "a2": {
+      "title": "Tiempo y Ausencias ya están disponibles",
+      "body": "Ficha desde el móvil, envía tu semana y solicita ausencias desde el menú."
+    }
+  },
+  "balance": {
+    "title": "Saldo de ausencias",
+    "empty": "Aún no hay saldos",
+    "days_one": "día",
+    "days_many": "días",
+    "days_other": "días",
+    "request": "Solicitar ausencia",
+    "open": "Ver todo"
+  },
+  "teamOut": {
+    "title": "Equipo fuera hoy",
+    "nobody": "Nadie de tu equipo está fuera hoy.",
+    "count_one": "{{count}} persona está fuera hoy.",
+    "count_many": "{{count}} personas están fuera hoy.",
+    "count_other": "{{count}} personas están fuera hoy.",
+    "pending": "pendiente de aprobación",
+    "more_one": "{{count}} más",
+    "more_many": "{{count}} más",
+    "more_other": "{{count}} más",
+    "open": "Calendario del equipo"
+  },
+  "learning": {
+    "title": "Formación",
+    "none": "No tienes cursos abiertos.",
+    "open": "Cursos abiertos: {{count}}",
+    "overdue": "{{count}} vencidos",
+    "go": "Abrir formación"
+  },
+  "payslip": {
+    "title": "Última nómina",
+    "none": "Aún no hay nómina este año.",
+    "net": "neto",
+    "go": "Abrir nómina"
+  },
+  "teamReviews": {
+    "title": "Evaluaciones del equipo",
+    "none": "No hay evaluaciones que escribir ahora.",
+    "total": "Evaluaciones del ciclo: {{count}}",
+    "waiting": "Esperan tu evaluación: {{count}}",
+    "toShare": "Listas para compartir: {{count}}",
+    "go": "Abrir evaluaciones del equipo"
+  }
+}

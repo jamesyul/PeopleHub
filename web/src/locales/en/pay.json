@@ -1,0 +1,158 @@
+{
+  "form": {
+    "required": "This field is required.",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "payslips": "Payslips",
+    "bank": "Bank account",
+    "comp": "Compensation"
+  },
+  "frequency": {
+    "Annual": "per year",
+    "Monthly": "per month"
+  },
+  "category": {
+    "BaseSalary": "Base salary",
+    "Bonus": "Bonus",
+    "Benefit": "Benefit",
+    "Allowance": "Allowance",
+    "Equity": "Equity",
+    "Other": "Other"
+  },
+  "bonusStatus": {
+    "Target": "Target",
+    "Proposed": "Proposed",
+    "Approved": "Approved",
+    "Paid": "Paid"
+  },
+  "bankStatus": {
+    "PendingApproval": "Pending approval",
+    "Active": "Active",
+    "Replaced": "Replaced",
+    "Rejected": "Rejected"
+  },
+  "reason": {
+    "Hire": "Hire",
+    "Merit": "Merit increase",
+    "Promotion": "Promotion",
+    "MarketAdjustment": "Market adjustment",
+    "Correction": "Correction",
+    "Other": "Other"
+  },
+  "comp": {
+    "title": "Compensation",
+    "description": "Your salary, bonus and Total Rewards. Only you and the people who approve changes can see this.",
+    "current": "Current base salary",
+    "since": "Since {{date}}",
+    "none": "No salary on record.",
+    "upcoming": "Upcoming change",
+    "from": "From {{date}}",
+    "noUpcoming": "No change is scheduled."
+  },
+  "bonus": {
+    "title": "Bonus",
+    "empty": "No bonus plans for you.",
+    "plan": "Plan",
+    "target": "Target",
+    "awarded": "Awarded",
+    "status": "Status",
+    "paid": "Paid on"
+  },
+  "rewards": {
+    "title": "Total Rewards",
+    "description": "Everything your employer spends on you in a year, by item.",
+    "empty": "No rewards to show for this year.",
+    "yearNav": "Choose a year",
+    "thisYear": "This year",
+    "perYear": "per year",
+    "other": "Other items",
+    "item": "Item",
+    "category": "Category",
+    "value": "Annual value",
+    "paidBy": "Paid by",
+    "employer": "Employer",
+    "you": "You"
+  },
+  "history": {
+    "title": "Salary history",
+    "period": "Period",
+    "now": "now",
+    "salary": "Base salary",
+    "grade": "Grade",
+    "reason": "Reason",
+    "empty": "No salary history yet."
+  },
+  "payslips": {
+    "title": "Payslips",
+    "description": "Your monthly payslips. Open one to read it here or download the PDF.",
+    "yearNav": "Choose a year",
+    "empty": "No payslips for this year",
+    "emptyText": "Payslips appear here after each payroll run.",
+    "period": "Month",
+    "gross": "Gross",
+    "deductions": "Tax and social security",
+    "net": "Net",
+    "actions": "Actions",
+    "view": "View",
+    "download": "Download PDF",
+    "viewerHint": "The PDF opens with your session and is shown in your language.",
+    "noInline": "Your browser cannot show the PDF here. Use the download button."
+  },
+  "bank": {
+    "title": "Bank account",
+    "description": "Where your pay goes. A change needs approval before it applies.",
+    "current": "Current account",
+    "pending": "Pending change",
+    "none": "Nothing here.",
+    "iban": "IBAN",
+    "bankName": "Bank",
+    "holder": "Account holder",
+    "since": "Active since {{date}}",
+    "changeTitle": "Request a change",
+    "changeHint": "Enter the new account. Only the last four characters are shown afterwards.",
+    "ibanHint": "Spaces are fine. Example: ES91 2100 0418 4502 0005 1332",
+    "ibanInvalid": "This is not a valid IBAN. Check the characters and the check digits.",
+    "pendingLock": "You already have a change waiting for approval. You can request another after it is decided.",
+    "request": "Request change",
+    "requested": "Change requested. It goes to approval.",
+    "history": "History",
+    "historyEmpty": "No earlier accounts.",
+    "status": "Status",
+    "validFrom": "Valid from",
+    "validTo": "Valid to"
+  },
+  "hr": {
+    "logged": "This view is logged: every time you open someone's pay data, your name, the person and the time are recorded.",
+    "lookupTitle": "Compensation and payroll lookup",
+    "lookupDescription": "Pick a person in your scope to see their compensation or payslips.",
+    "person": "Person",
+    "compOf": "Compensation",
+    "payslipsOf": "Payslips",
+    "compTitle": "Compensation of {{name}}",
+    "compDescription": "Salary, bonus, Total Rewards and history.",
+    "payrollTitle": "Payslips of {{name}}",
+    "payrollDescription": "Monthly payslips of this person.",
+    "changeTitle": "Propose a compensation change",
+    "changeHint": "A second HR person has to approve it. You cannot approve your own proposal.",
+    "effective": "Effective date",
+    "newSalary": "New base salary ({{currency}})",
+    "salaryHint": "Use the same pay frequency as the current salary.",
+    "salaryInvalid": "Enter an amount above zero.",
+    "grade": "Grade (optional)",
+    "reason": "Reason",
+    "choose": "Choose...",
+    "propose": "Send for approval",
+    "proposed": "Change proposed. It waits for approval."
+  },
+  "summary": {
+    "currentSalary": "Current salary",
+    "newSalary": "New salary",
+    "change": "Change",
+    "grade": "Grade",
+    "reason": "Reason",
+    "effective": "Effective date",
+    "reveal": "Show",
+    "hide": "Hide"
+  }
+}

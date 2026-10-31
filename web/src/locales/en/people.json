@@ -1,0 +1,170 @@
+{
+  "directory": {
+    "title": "People directory",
+    "description": "Find colleagues by name, job title or organization.",
+    "search": "Search",
+    "searchHint": "Name, job title, email...",
+    "org": "Organization",
+    "location": "Location",
+    "all": "All",
+    "view": "View",
+    "cards": "Cards",
+    "list": "List",
+    "count_one": "{{count}} person",
+    "count_other": "{{count}} people",
+    "empty": "No people found",
+    "emptyText": "Change the search or the filters."
+  },
+  "person": {
+    "title": "Employee"
+  },
+  "org": {
+    "title": "Organization chart",
+    "description": "Browse the organization structure and its members.",
+    "tree": "Organizations",
+    "empty": "No organizations",
+    "expand": "Expand {{name}}",
+    "collapse": "Collapse {{name}}",
+    "lead": "Lead",
+    "subOrgs": "Sub-organizations",
+    "members_one": "{{count}} member",
+    "members_other": "{{count}} members",
+    "membersTitle": "Members",
+    "noMembers": "No members in this organization"
+  },
+  "team": {
+    "title": "My team",
+    "description": "Your direct and indirect reports. You can request job changes for them.",
+    "empty": "No direct reports",
+    "emptyText": "People who report to you will appear here.",
+    "requestChange": "Request job change",
+    "requestHint": "The change is sent for approval and takes effect on the date you choose.",
+    "direct": "Direct",
+    "indirect": "Indirect"
+  },
+  "form": {
+    "required": "This field is required.",
+    "cancel": "Cancel",
+    "save": "Save",
+    "yes": "Yes",
+    "no": "No",
+    "actions": "Actions",
+    "back": "Back",
+    "next": "Next",
+    "choose": "Choose...",
+    "delete": "Delete",
+    "fteHint": "A number above 0 and up to 1 (for example 0.8).",
+    "fteRange": "Enter a number above 0 and up to 1."
+  },
+  "reason": {
+    "Hire": "Hire",
+    "Promotion": "Promotion",
+    "Transfer": "Transfer",
+    "ManagerChange": "Manager change",
+    "WorkingTimeChange": "Working time change",
+    "Resignation": "Resignation",
+    "Dismissal": "Dismissal",
+    "EndOfContract": "End of contract",
+    "Retirement": "Retirement",
+    "Other": "Other"
+  },
+  "workerType": {
+    "Employee": "Employee",
+    "Contractor": "Contractor",
+    "Intern": "Intern"
+  },
+  "col": {
+    "name": "Name",
+    "title": "Job title",
+    "org": "Organization",
+    "location": "Location",
+    "email": "Email",
+    "status": "Status",
+    "relation": "Relationship"
+  },
+  "me": {
+    "title": "My profile"
+  },
+  "profile": {
+    "manager": "Manager",
+    "tabs": "Profile sections",
+    "limited": "You can see the basic profile of this person."
+  },
+  "tab": {
+    "job": "Job",
+    "personal": "Personal",
+    "dependents": "Dependents",
+    "history": "History"
+  },
+  "actions": {
+    "changeJob": "Change job",
+    "terminate": "Terminate",
+    "compensation": "Compensation",
+    "payslips": "Payslips"
+  },
+  "asOf": {
+    "label": "View as of",
+    "hint": "Shows the job on that date.",
+    "reset": "Back to today",
+    "banner": "Showing the situation as of {{date}}."
+  },
+  "job": {
+    "employeeNumber": "Employee number",
+    "position": "Position",
+    "org": "Organization",
+    "manager": "Manager",
+    "location": "Location",
+    "costCenter": "Cost center",
+    "workerType": "Worker type",
+    "fte": "FTE",
+    "hireDate": "Hire date",
+    "terminationDate": "Termination date",
+    "effectiveFrom": "Effective from",
+    "reports": "Direct reports",
+    "noReports": "No direct reports."
+  },
+  "personal": {
+    "legalName": "Legal name",
+    "birthDate": "Birth date",
+    "phone": "Personal phone",
+    "email": "Work email"
+  },
+  "contact": {
+    "edit": "Edit contact details",
+    "title": "Contact details",
+    "description": "Only you can change these.",
+    "preferredName": "Preferred name",
+    "preferredHint": "Leave empty to use your legal name.",
+    "phone": "Personal phone",
+    "saved": "Contact details saved."
+  },
+  "dependents": {
+    "add": "Add dependent",
+    "edit": "Edit dependent",
+    "description": "Family members shown to HR for benefits.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "name": "Name",
+    "relationship": "Relationship",
+    "birthDate": "Birth date",
+    "beneficiary": "Beneficiary",
+    "saved": "Dependent saved.",
+    "deleted": "Dependent deleted.",
+    "empty": "No dependents registered",
+    "editNamed": "Edit {{name}}",
+    "deleteNamed": "Delete {{name}}",
+    "deleteTitle": "Delete dependent?",
+    "deleteText": "{{name}} will be removed from your record."
+  },
+  "relationship": {
+    "Spouse": "Spouse",
+    "Child": "Child",
+    "Other": "Other"
+  },
+  "history": {
+    "empty": "No job history",
+    "current": "Current",
+    "future": "Future",
+    "open": "open"
+  }
+}

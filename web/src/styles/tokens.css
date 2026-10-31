@@ -1,0 +1,121 @@
+/*
+ * PeopleHub design tokens (plan 8.2).
+ * Brand: deep teal. Accent: warm amber. Neutrals: slate with a slight warm tint.
+ * Light is the default; dark is applied with data-theme="dark" on <html>.
+ * Contrast pairs (checked): text on bg/surface >= 7:1, muted >= 5:1, brand-fg on brand >= 5:1,
+ * status text on its soft background >= 4.5:1, input border >= 3:1 on surface.
+ */
+:root {
+  color-scheme: light;
+
+  /* color roles */
+  --bg: #f5f7f6;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #eef2f1;
+  --text: #0f1a1f;
+  --text-muted: #46555e;
+  --border: #d9e0e2;
+  --border-strong: #77868f;
+  --ring: #0f766e;
+  --overlay: rgb(10 20 24 / 0.5);
+
+  --brand: #0f766e;
+  --brand-fg: #ffffff;
+  --brand-hover: #0b5f58;
+  --brand-soft: #e2f3f0;
+  --brand-soft-fg: #0b524c;
+
+  --accent: #f59e0b;
+  --accent-fg: #2b1700;
+  --accent-soft: #fdf1d3;
+  --accent-soft-fg: #7a4108;
+
+  --success: #15803d;
+  --success-soft: #dcf5e4;
+  --success-soft-fg: #11602f;
+  --warning: #b45309;
+  --warning-soft: #fdecd0;
+  --warning-soft-fg: #7a3d08;
+  --danger: #b91c1c;
+  --danger-soft: #fde2e2;
+  --danger-soft-fg: #8f1818;
+  --info: #1d4ed8;
+  --info-soft: #e0e9fd;
+  --info-soft-fg: #1a3da3;
+
+  /* spacing scale (4/8/12/16/24/32/48/64) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* radius 6/10/16 */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+
+  /* shadows (2 levels) */
+  --sh-sm: 0 1px 2px rgb(15 26 31 / 0.06), 0 1px 3px rgb(15 26 31 / 0.08);
+  --sh-md: 0 8px 24px rgb(15 26 31 / 0.12), 0 2px 6px rgb(15 26 31 / 0.08);
+
+  /* type scale */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-2xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --fs-3xl: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+
+  /* motion */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0a1215;
+  --surface: #111b20;
+  --surface-raised: #172329;
+  --surface-sunken: #0d171b;
+  --text: #e8eff1;
+  --text-muted: #a2b3ba;
+  --border: #25353c;
+  --border-strong: #6f8590;
+  --ring: #2dd4bf;
+  --overlay: rgb(0 0 0 / 0.62);
+
+  --brand: #2dd4bf;
+  --brand-fg: #04201d;
+  --brand-hover: #5eead4;
+  --brand-soft: #10302d;
+  --brand-soft-fg: #8ff0e1;
+
+  --accent: #fbbf24;
+  --accent-fg: #2b1700;
+  --accent-soft: #3a2a0a;
+  --accent-soft-fg: #fcd579;
+
+  --success: #4ade80;
+  --success-soft: #11301c;
+  --success-soft-fg: #86efac;
+  --warning: #fbbf24;
+  --warning-soft: #3a2a0a;
+  --warning-soft-fg: #fcd579;
+  --danger: #f87171;
+  --danger-soft: #3b1515;
+  --danger-soft-fg: #fca5a5;
+  --info: #7aa2ff;
+  --info-soft: #14244d;
+  --info-soft-fg: #a9c3ff;
+
+  --sh-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --sh-md: 0 8px 24px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.4);
+}

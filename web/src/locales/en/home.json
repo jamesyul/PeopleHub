@@ -1,0 +1,82 @@
+{
+  "title": "Home",
+  "greeting": "Hello, {{name}}",
+  "subtitle": "Here is what needs your attention today.",
+  "viewing": "Viewing as {{role}}",
+  "inbox": {
+    "title": "Inbox",
+    "pending_one": "You have {{count}} task waiting for you.",
+    "pending_other": "You have {{count}} tasks waiting for you.",
+    "none": "You are all caught up.",
+    "open": "Open inbox"
+  },
+  "quickLinks": {
+    "title": "Quick links"
+  },
+  "team": {
+    "title": "My team",
+    "body": "See your direct and indirect reports and request job changes.",
+    "open": "Open my team"
+  },
+  "hr": {
+    "title": "HR actions",
+    "body": "Start a hire or keep an eye on running processes."
+  },
+  "system": {
+    "title": "System status",
+    "api": "API",
+    "database": "Database",
+    "ok": "Operational",
+    "note": "Static values until the API reports real status."
+  },
+  "announcements": {
+    "title": "Announcements",
+    "a1": {
+      "title": "Welcome to {{appName}}",
+      "body": "This is a learning project. Every person, number and document is fake."
+    },
+    "a2": {
+      "title": "Time and Time Off are live",
+      "body": "Check in from your phone, submit your week and request time off from the menu."
+    }
+  },
+  "balance": {
+    "title": "Time off balance",
+    "empty": "No balances yet",
+    "days_one": "day",
+    "days_other": "days",
+    "request": "Request time off",
+    "open": "See all"
+  },
+  "teamOut": {
+    "title": "Team out today",
+    "nobody": "Nobody in your team is off today.",
+    "count_one": "{{count}} person is off today.",
+    "count_other": "{{count}} people are off today.",
+    "pending": "pending approval",
+    "more_one": "{{count}} more",
+    "more_other": "{{count}} more",
+    "open": "Team calendar"
+  },
+  "learning": {
+    "title": "Learning",
+    "none": "You have no open courses.",
+    "open": "Open courses: {{count}}",
+    "overdue": "{{count}} overdue",
+    "go": "Open learning"
+  },
+  "payslip": {
+    "title": "Latest payslip",
+    "none": "No payslip yet this year.",
+    "net": "net",
+    "go": "Open pay"
+  },
+  "teamReviews": {
+    "title": "Team reviews",
+    "none": "No reviews to write now.",
+    "total": "Reviews in the cycle: {{count}}",
+    "waiting": "Waiting for your review: {{count}}",
+    "toShare": "Ready to share: {{count}}",
+    "go": "Open team reviews"
+  }
+}

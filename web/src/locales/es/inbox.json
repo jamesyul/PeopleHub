@@ -1,0 +1,132 @@
+{
+  "title": "Bandeja de entrada",
+  "description": "Tareas que te esperan, tu historial, notificaciones y las solicitudes que has iniciado.",
+  "tab": {
+    "actions": "Acciones",
+    "archive": "Archivo",
+    "notifications": "Notificaciones",
+    "requests": "Mis solicitudes"
+  },
+  "empty": {
+    "actions": "Estás al día",
+    "actionsText": "Las nuevas aprobaciones y tareas aparecerán aquí.",
+    "archive": "No hay tareas archivadas",
+    "archiveText": "Las tareas que hayas gestionado se listarán aquí.",
+    "notifications": "No hay notificaciones",
+    "notificationsText": "Las novedades sobre tus solicitudes y tareas aparecen aquí.",
+    "requests": "Aún no hay solicitudes",
+    "requestsText": "Las contrataciones y cambios de puesto que inicies se seguirán aquí."
+  },
+  "action": {
+    "Approve": "Aprobar",
+    "Deny": "Denegar",
+    "SendBack": "Devolver",
+    "Done": "Marcar como hecha"
+  },
+  "comment": {
+    "label": "Comentario",
+    "hint": "Obligatorio para denegar o devolver.",
+    "required": "Escribe un comentario para denegar o devolver."
+  },
+  "row": {
+    "from": "de {{name}}",
+    "effective": "con efecto {{date}}",
+    "overdue": "Vencida",
+    "due": "Vence {{date}}",
+    "delegated": "Delegada en ti",
+    "started": "Iniciada {{date}}"
+  },
+  "batch": {
+    "select": "Seleccionar la tarea de {{name}}",
+    "selectAll": "Seleccionar todo",
+    "mixed": "Selecciona solo aprobaciones o solo tareas.",
+    "selected_one": "{{count}} seleccionada",
+    "selected_many": "{{count}} seleccionadas",
+    "selected_other": "{{count}} seleccionadas",
+    "title_one": "{{action}} {{count}} tarea",
+    "title_many": "{{action}} {{count}} tareas",
+    "title_other": "{{action}} {{count}} tareas",
+    "hint": "El mismo comentario se aplica a todas las tareas seleccionadas.",
+    "resultsHint": "Resultado de cada tarea:",
+    "ok": "hecho",
+    "cancel": "Cancelar",
+    "close": "Cerrar"
+  },
+  "drawer": {
+    "title": "Detalle de la solicitud",
+    "description": "Resumen, pasos e historial de esta solicitud.",
+    "subject": "Sobre {{name}}",
+    "initiator": "solicitada por {{name}}",
+    "summary": "Resumen",
+    "steps": "Pasos",
+    "timeline": "Historial",
+    "decide": "Tu decisión",
+    "cancel": "Cancelar solicitud"
+  },
+  "event": {
+    "Started": "Solicitud iniciada",
+    "StepAssigned": "Paso asignado",
+    "Approved": "Aprobado",
+    "Denied": "Denegado",
+    "SentBack": "Devuelto",
+    "Resubmitted": "Reenviado",
+    "Delegated": "Delegado",
+    "Cancelled": "Cancelado",
+    "Completed": "Completado",
+    "Reassigned": "Reasignado",
+    "Skipped": "Paso omitido"
+  },
+  "definition": {
+    "hcm.hire": "Contratación",
+    "hcm.change_job": "Cambio de puesto",
+    "hcm.terminate": "Baja",
+    "time.timesheet": "Hoja de horas",
+    "absence.time_off": "Ausencia",
+    "absence.loa": "Licencia",
+    "payroll.bank_account": "Cambio de cuenta bancaria",
+    "comp.change": "Cambio de compensación",
+    "recruiting.requisition": "Vacante"
+  },
+  "notification": {
+    "bp": {
+      "task_assigned": "Nueva tarea: {{definition}}",
+      "completed": "Tu solicitud se ha completado: {{definition}}",
+      "denied": "Tu solicitud ha sido denegada: {{definition}}"
+    }
+  },
+  "notifications": {
+    "readAll": "Marcar todo como leído",
+    "unread": "Nueva"
+  },
+  "toast": {
+    "done": "Tarea: {{action}}.",
+    "cancelled": "Solicitud cancelada."
+  },
+  "field": {
+    "position": "Puesto",
+    "org": "Organización",
+    "manager": "Responsable",
+    "costCenter": "Centro de coste",
+    "location": "Ubicación",
+    "fte": "Jornada (0-1)",
+    "effectiveDate": "Fecha de efecto",
+    "reason": "Motivo",
+    "hireDate": "Fecha de alta",
+    "workerType": "Tipo de trabajador",
+    "name": "Nombre",
+    "birthDate": "Fecha de nacimiento",
+    "terminationDate": "Último día de trabajo"
+  },
+  "reason": {
+    "Hire": "Contratación",
+    "Promotion": "Promoción",
+    "Transfer": "Traslado",
+    "ManagerChange": "Cambio de responsable",
+    "WorkingTimeChange": "Cambio de jornada",
+    "Resignation": "Dimisión",
+    "Dismissal": "Despido",
+    "EndOfContract": "Fin de contrato",
+    "Retirement": "Jubilación",
+    "Other": "Otro"
+  }
+}

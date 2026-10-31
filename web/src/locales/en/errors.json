@@ -1,0 +1,158 @@
+{
+  "api": {
+    "auth": {
+      "invalid_credentials": "Incorrect username or password.",
+      "locked": "This account is locked. Contact your administrator.",
+      "unauthorized": "Your session has expired. Sign in again.",
+      "forbidden": "You do not have permission to do this.",
+      "wrong_password": "The current password is incorrect."
+    },
+    "network": {
+      "unreachable": "Cannot reach the server. Check your connection and try again."
+    },
+    "unknown": "Something went wrong. Please try again.",
+    "http": {
+      "not_found": "We could not find what you asked for.",
+      "too_many": "Too many requests. Wait a moment and try again."
+    },
+    "bp": {
+      "self_approval": "You cannot approve your own request. It goes to the next approver.",
+      "comment_required": "A comment is required to deny or send back.",
+      "task_not_pending": "This task was already handled by someone else.",
+      "task_not_found": "The task no longer exists.",
+      "not_assignee": "This task is not assigned to you.",
+      "instance_not_found": "The process no longer exists.",
+      "instance_not_in_progress": "This process is no longer in progress.",
+      "invalid_action": "That action is not valid for this task.",
+      "definition_not_found": "The process definition was not found."
+    },
+    "hcm": {
+      "position_not_open": "That position is not open any more.",
+      "position_not_found": "The position was not found.",
+      "process_already_open": "There is already a process in progress for this person.",
+      "employee_not_found": "The employee was not found.",
+      "employee_not_active": "The employee is not active.",
+      "cannot_terminate_self": "You cannot terminate yourself.",
+      "hire_date_too_old": "The hire date is too far in the past.",
+      "no_assignment_on_date": "The employee has no job on that date.",
+      "org_out_of_scope": "That organization is outside your scope."
+    },
+    "effective_dating": {
+      "later_row_exists": "There is already a later change for this date. Choose a date after it."
+    },
+    "admin": {
+      "self_grant": "You cannot change your own roles.",
+      "code_exists": "That code already exists.",
+      "duplicate_holiday": "The same date appears twice in the holiday list.",
+      "not_found": "The item was not found."
+    },
+    "concurrency": {
+      "conflict": "Someone else changed this at the same time. Reload and try again."
+    },
+    "validation": {
+      "failed": "Please check the data you entered."
+    },
+    "delegation": {
+      "self": "You cannot delegate to yourself.",
+      "invalid_range": "The end date must be on or after the start date.",
+      "delegate_not_active": "The delegate is not an active employee."
+    },
+    "db": {
+      "reference_not_found": "One of the selected items no longer exists. Reload and try again."
+    },
+    "time": {
+      "already_checked_in": "You are already checked in. Check out first.",
+      "not_checked_in": "You are not checked in.",
+      "shift_too_long": "This shift is longer than 16 hours, so it cannot be closed with a check-out. Correct the entry with the real end time and a reason.",
+      "invalid_range": "The times are not valid: the end must be after the start, the break shorter than the shift and the shift at most 16 hours.",
+      "in_future": "The end time cannot be in the future.",
+      "overlap": "This entry overlaps another entry of yours.",
+      "period_locked": "That month is locked. Ask HR to reopen it.",
+      "week_submitted": "That week was already submitted, so its entries cannot change.",
+      "open_entry": "There is an entry without a check-out in that week. Close or correct it before submitting.",
+      "invalid_week": "The week must start on a Monday.",
+      "week_not_started": "You cannot submit a week that has not started yet.",
+      "invalid_source": "The check-in source is not valid.",
+      "entry_not_found": "The entry no longer exists.",
+      "period_not_locked": "That month is not locked, so there is nothing to reopen."
+    },
+    "absence": {
+      "type_not_found": "That absence type is not available.",
+      "invalid_range": "The dates are not valid. The end cannot be before the start (calendar views are limited to 62 days).",
+      "cross_year": "A request must stay inside one calendar year. Split it in two.",
+      "no_working_days": "There are no working days in that range.",
+      "insufficient_balance": "You do not have enough balance for this request.",
+      "overlap": "You already have a request or leave on some of these days.",
+      "request_not_found": "The request no longer exists.",
+      "cannot_cancel": "This request can no longer be cancelled.",
+      "loa_not_found": "The leave of absence no longer exists.",
+      "loa_not_active": "The leave is not active, so a return cannot be recorded.",
+      "self_adjust": "You cannot adjust your own balance."
+    },
+    "attachment": {
+      "too_large": "The file is larger than 5 MB.",
+      "too_many": "This item already has the maximum number of files.",
+      "invalid_type": "Only PDF, PNG and JPEG files are accepted.",
+      "not_found": "The file was not found.",
+      "locked": "Files can only be changed while the request is pending."
+    },
+    "pay": {
+      "invalid_iban": "The IBAN is not valid.",
+      "bank_change_pending": "There is already a bank account change waiting for approval.",
+      "payslip_not_found": "The payslip was not found."
+    },
+    "comp": {
+      "self_change": "You cannot change your own compensation.",
+      "no_current_salary": "This person has no current salary to change.",
+      "change_pending": "There is already a compensation change waiting for approval."
+    },
+    "learning": {
+      "course_not_found": "The course was not found.",
+      "due_in_past": "The due date cannot be in the past.",
+      "assignment_not_found": "The course assignment was not found.",
+      "already_completed": "This course is already completed.",
+      "no_targets": "Choose at least one person or an organization with active people."
+    },
+    "performance": {
+      "invalid_dates": "The dates are not valid: each deadline must not be before the one before it.",
+      "cycle_open": "There is already an open review cycle.",
+      "review_not_found": "The review was not found.",
+      "self_submitted": "The self review was already submitted.",
+      "weights_not_100": "The goal weights must add up to 100 %.",
+      "goal_not_found": "One of the goals no longer exists.",
+      "self_not_submitted": "The employee has not submitted the self review yet.",
+      "manager_submitted": "The manager review was already submitted.",
+      "rating_required": "Rate every goal and give an overall rating before submitting.",
+      "not_ready_to_share": "The manager review must be submitted before it can be shared.",
+      "cycle_closed": "This review cycle is closed.",
+      "cycle_not_found": "The review cycle was not found."
+    },
+    "recruiting": {
+      "requisition_not_found": "The requisition was not found.",
+      "not_draft": "Only a draft requisition can be changed or submitted.",
+      "own_requisition": "You cannot apply to your own requisition.",
+      "posting_closed": "This posting is closed.",
+      "already_applied": "You already applied to this position.",
+      "invalid_stage": "The candidate cannot move to that stage.",
+      "not_at_offer": "Only a candidate at the Offer stage of an open requisition can be hired.",
+      "birth_date_required": "The date of birth is required to hire an external candidate.",
+      "internal_applies_itself": "An internal candidate applies by themselves from the internal jobs page.",
+      "application_not_found": "The application was not found.",
+      "hiring_manager_invalid": "The hiring manager is not valid for this position."
+    }
+  },
+  "forbidden": {
+    "title": "You do not have access to this page",
+    "body": "Your roles do not include the permission needed for this page. If you think this is a mistake, contact your HRIS administrator.",
+    "home": "Go to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has moved.",
+    "home": "Go to home"
+  },
+  "boundary": {
+    "title": "Something went wrong",
+    "body": "An unexpected error stopped this screen. You can try again or go back home."
+  }
+}

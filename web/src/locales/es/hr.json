@@ -1,0 +1,111 @@
+{
+  "newEmployee": {
+    "title": "Contratar empleado"
+  },
+  "processes": {
+    "title": "Procesos"
+  },
+  "field": {
+    "position": "Puesto",
+    "org": "Organización",
+    "manager": "Responsable",
+    "costCenter": "Centro de coste",
+    "location": "Ubicación",
+    "fte": "Jornada (0-1)",
+    "effectiveDate": "Fecha de efecto",
+    "reason": "Motivo",
+    "hireDate": "Fecha de alta",
+    "workerType": "Tipo de trabajador",
+    "name": "Nombre",
+    "birthDate": "Fecha de nacimiento",
+    "terminationDate": "Último día de trabajo"
+  },
+  "form": {
+    "required": "Este campo es obligatorio.",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "yes": "Sí",
+    "no": "No",
+    "actions": "Acciones",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "choose": "Elige...",
+    "delete": "Eliminar",
+    "fteHint": "Un número mayor que 0 y hasta 1 (por ejemplo 0,8).",
+    "fteRange": "Introduce un número mayor que 0 y hasta 1."
+  },
+  "reason": {
+    "Hire": "Contratación",
+    "Promotion": "Promoción",
+    "Transfer": "Traslado",
+    "ManagerChange": "Cambio de responsable",
+    "WorkingTimeChange": "Cambio de jornada",
+    "Resignation": "Dimisión",
+    "Dismissal": "Despido",
+    "EndOfContract": "Fin de contrato",
+    "Retirement": "Jubilación",
+    "Other": "Otro"
+  },
+  "workerType": {
+    "Employee": "Empleado",
+    "Contractor": "Autónomo",
+    "Intern": "Becario"
+  },
+  "hire": {
+    "description": "Inicia una contratación. Pasa por RR. HH. para su aprobación antes de crear al empleado.",
+    "steps": "Pasos de la contratación",
+    "step": {
+      "person": "Persona",
+      "job": "Puesto",
+      "placement": "Ubicación",
+      "review": "Revisión"
+    },
+    "firstName": "Nombre legal",
+    "lastName": "Apellidos legales",
+    "preferredName": "Nombre preferido (opcional)",
+    "birthDate": "Fecha de nacimiento",
+    "birthFuture": "La fecha de nacimiento no puede ser futura.",
+    "openOnly": "Solo se listan los puestos abiertos de la organización.",
+    "noOpenPositions": "Esta organización no tiene puestos abiertos.",
+    "managerHint": "Opcional. Déjalo vacío para usar al responsable de la organización.",
+    "name": "Nombre",
+    "submit": "Enviar contratación a aprobación",
+    "submitted": "Contratación enviada a aprobación."
+  },
+  "changeJob": {
+    "title": "Cambio de puesto",
+    "description": "Cambio con fecha de efecto de puesto, organización, responsable o jornada.",
+    "hint": "Rellena solo lo que cambia. Los campos vacíos mantienen su valor actual.",
+    "noChange": "Sin cambio",
+    "positionHint": "Solo se listan los puestos abiertos.",
+    "nothing": "Cambia al menos un campo.",
+    "preview": "Antes y después",
+    "submit": "Enviar cambio a aprobación",
+    "submitted": "Cambio de puesto enviado a aprobación."
+  },
+  "terminate": {
+    "title": "Dar de baja al empleado",
+    "description": "Finaliza la relación laboral en el último día de trabajo que elijas.",
+    "warning": "Esto inicia un proceso de baja. El empleado mantiene el acceso hasta que se apruebe y llegue la fecha.",
+    "date": "Último día de trabajo",
+    "dateHint": "La relación laboral termina al final de este día.",
+    "submit": "Enviar baja a aprobación",
+    "submitted": "Baja enviada a aprobación."
+  },
+  "monitor": {
+    "description": "Todos los procesos que puedes ver. Cancela o reasigna los que están en curso.",
+    "status": "Estado",
+    "all": "Todos los estados",
+    "process": "Proceso",
+    "subject": "Empleado",
+    "initiator": "Iniciado por",
+    "started": "Inicio",
+    "view": "Ver",
+    "empty": "No se encontraron procesos",
+    "reassign": "Reasignar",
+    "reassignHint": "Elige quién se hace cargo de la tarea pendiente.",
+    "newAssignee": "Nuevo responsable",
+    "noPending": "No hay ninguna tarea pendiente que reasignar.",
+    "reassigned": "Tarea reasignada."
+  }
+}

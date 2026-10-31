@@ -1,0 +1,10 @@
+{
+  "title": "Search",
+  "withQuery": "Results for \"{{q}}\"",
+  "hint": "Type in the search box (Ctrl+K) to find people and pages.",
+  "people": "People",
+  "pages": "Pages",
+  "noPeople": "No people found",
+  "noPeopleText": "Try another name, job title or organization.",
+  "noPages": "No matching pages."
+}

@@ -1,0 +1,98 @@
+{
+  "actions": {
+    "close": "Cerrar",
+    "retry": "Reintentar",
+    "back": "Volver",
+    "cancel": "Cancelar"
+  },
+  "skipToContent": "Saltar al contenido principal",
+  "loading": "Cargando...",
+  "comingSoon": "Próximamente",
+  "placeholder": {
+    "title": "Esta pantalla está en construcción",
+    "body": "Los datos y las acciones de esta página aparecerán aquí en una fase posterior del desarrollo de {{appName}}."
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "English",
+    "es": "Español"
+  },
+  "theme": {
+    "label": "Tema",
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "roleView": {
+    "label": "Vista de rol",
+    "hint": "Cambia tu inicio y tu menú. Tu acceso no cambia.",
+    "roles": {
+      "Employee": "Empleado",
+      "Manager": "Responsable",
+      "Hr": "RR. HH.",
+      "AdminHris": "Admin. HRIS"
+    }
+  },
+  "status": {
+    "InProgress": "En curso",
+    "Pending": "Pendiente",
+    "Completed": "Completado",
+    "Approved": "Aprobado",
+    "Done": "Hecho",
+    "Active": "Activo",
+    "Denied": "Denegado",
+    "Rejected": "Rechazado",
+    "Terminated": "Baja",
+    "Cancelled": "Cancelado",
+    "Skipped": "Omitido",
+    "SentBack": "Devuelto",
+    "OnLeave": "De baja temporal",
+    "PendingHire": "Alta pendiente",
+    "Draft": "Borrador",
+    "Submitted": "Enviada",
+    "Returned": "Reincorporado",
+    "PendingApproval": "Pendiente de aprobación",
+    "Open": "Abierta",
+    "OnHold": "En pausa",
+    "Filled": "Cubierta",
+    "Closed": "Cerrada",
+    "Assigned": "Asignado"
+  },
+  "diff": {
+    "caption": "Cambios propuestos",
+    "field": "Campo",
+    "current": "Actual",
+    "proposed": "Propuesto",
+    "none": "No hay cambios seleccionados."
+  },
+  "empty": {
+    "title": "Todavía no hay nada aquí"
+  },
+  "pagination": {
+    "label": "Paginación",
+    "status": "Página {{page}} de {{pages}} ({{total}} resultados)",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "picker": {
+    "change": "Cambiar",
+    "placeholder": "Escribe un nombre para buscar...",
+    "results": "Resultados de la búsqueda",
+    "none": "No se encontró a nadie."
+  },
+  "period": {
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "batchApprove": {
+    "title": "Aprobar {{count}} elementos",
+    "hint": "Cada elemento se aprueba por separado. Si uno no se puede aprobar, los demás siguen adelante.",
+    "summary": "{{ok}} aprobados, {{failed}} con error.",
+    "ok": "Aprobado",
+    "approve": "Aprobar todo"
+  },
+  "chart": {
+    "noData": "Aún no hay nada que mostrar.",
+    "showTable": "Ver tabla de datos"
+  }
+}

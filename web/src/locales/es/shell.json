@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "inbox": "Bandeja de entrada",
+    "me": "Mi perfil",
+    "delegations": "Delegaciones",
+    "people": "Directorio de personas",
+    "org": "Organigrama",
+    "team": "Mi equipo",
+    "hire": "Contratar empleado",
+    "processes": "Procesos",
+    "roles": "Roles de seguridad",
+    "absenceTypes": "Tipos de ausencia",
+    "calendars": "Calendarios de festivos",
+    "adminProcesses": "Definiciones de proceso",
+    "audit": "Registro de auditoría",
+    "users": "Cuentas de usuario",
+    "time": "Tiempo",
+    "timeOff": "Ausencias",
+    "pay": "Nómina",
+    "compensation": "Compensación",
+    "learning": "Formación",
+    "performance": "Desempeño",
+    "recruiting": "Selección",
+    "insights": "Analítica",
+    "teamTime": "Horas del equipo",
+    "teamAbsence": "Ausencias del equipo",
+    "hrAbsence": "Administrar ausencias",
+    "hrPeriods": "Periodos de tiempo",
+    "jobs": "Empleo interno",
+    "teamLearning": "Formación del equipo",
+    "teamPerformance": "Evaluaciones del equipo",
+    "hrCompensation": "Compensación y nómina",
+    "hrLearning": "Catálogo de cursos",
+    "hrPerformance": "Ciclos de evaluación"
+  },
+  "sections": {
+    "work": "Mi trabajo",
+    "people": "Personas",
+    "hr": "RR. HH.",
+    "admin": "Administración",
+    "soon": "Más módulos"
+  },
+  "topbar": {
+    "home": "Inicio de {{appName}}",
+    "appMenu": "Aplicaciones",
+    "search": "Buscar personas y páginas",
+    "searchHint": "Buscar...",
+    "inbox": "Bandeja de entrada",
+    "inboxCount_one": "Bandeja de entrada, {{count}} tarea pendiente",
+    "inboxCount_many": "Bandeja de entrada, {{count}} tareas pendientes",
+    "inboxCount_other": "Bandeja de entrada, {{count}} tareas pendientes",
+    "account": "Menú de la cuenta"
+  },
+  "menu": {
+    "title": "Todas las aplicaciones",
+    "description": "Elige adónde quieres ir.",
+    "preferences": "Preferencias"
+  },
+  "palette": {
+    "title": "Buscar",
+    "description": "Busca páginas y personas. Usa las flechas para moverte y Intro para abrir.",
+    "placeholder": "Escribe para buscar...",
+    "empty": "Sin resultados.",
+    "pages": "Páginas",
+    "people": "Personas",
+    "searchPeople": "Buscar personas por \"{{q}}\""
+  },
+  "profile": {
+    "myProfile": "Mi perfil",
+    "delegations": "Delegaciones",
+    "signOut": "Cerrar sesión"
+  },
+  "tabs": {
+    "label": "Navegación principal",
+    "home": "Inicio",
+    "time": "Tiempo",
+    "inbox": "Bandeja",
+    "menu": "Menú"
+  },
+  "footer": "{{appName}} es un proyecto de aprendizaje. Todos los datos son ficticios.",
+  "context": {
+    "loading": "Cargando tu espacio de trabajo...",
+    "error": "No hemos podido cargar tu espacio de trabajo.",
+    "mockBanner": "API simulada activa"
+  }
+}

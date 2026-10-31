@@ -1,0 +1,158 @@
+{
+  "form": {
+    "required": "Este campo es obligatorio.",
+    "cancel": "Cancelar"
+  },
+  "nav": {
+    "payslips": "Nóminas",
+    "bank": "Cuenta bancaria",
+    "comp": "Compensación"
+  },
+  "frequency": {
+    "Annual": "al año",
+    "Monthly": "al mes"
+  },
+  "category": {
+    "BaseSalary": "Salario base",
+    "Bonus": "Bonus",
+    "Benefit": "Beneficio",
+    "Allowance": "Complemento",
+    "Equity": "Acciones",
+    "Other": "Otros"
+  },
+  "bonusStatus": {
+    "Target": "Objetivo",
+    "Proposed": "Propuesto",
+    "Approved": "Aprobado",
+    "Paid": "Pagado"
+  },
+  "bankStatus": {
+    "PendingApproval": "Pendiente de aprobación",
+    "Active": "Activa",
+    "Replaced": "Sustituida",
+    "Rejected": "Rechazada"
+  },
+  "reason": {
+    "Hire": "Contratación",
+    "Merit": "Subida por mérito",
+    "Promotion": "Promoción",
+    "MarketAdjustment": "Ajuste de mercado",
+    "Correction": "Corrección",
+    "Other": "Otro"
+  },
+  "comp": {
+    "title": "Compensación",
+    "description": "Tu salario, tu bonus y tu Total Rewards. Solo tú y quienes aprueban cambios pueden verlo.",
+    "current": "Salario base actual",
+    "since": "Desde el {{date}}",
+    "none": "No hay salario registrado.",
+    "upcoming": "Próximo cambio",
+    "from": "A partir del {{date}}",
+    "noUpcoming": "No hay ningún cambio programado."
+  },
+  "bonus": {
+    "title": "Bonus",
+    "empty": "No tienes planes de bonus.",
+    "plan": "Plan",
+    "target": "Objetivo",
+    "awarded": "Concedido",
+    "status": "Estado",
+    "paid": "Pagado el"
+  },
+  "rewards": {
+    "title": "Retribución total",
+    "description": "Todo lo que tu empresa invierte en ti en un año, por concepto.",
+    "empty": "No hay conceptos que mostrar este año.",
+    "yearNav": "Elegir año",
+    "thisYear": "Este año",
+    "perYear": "al año",
+    "other": "Otros conceptos",
+    "item": "Concepto",
+    "category": "Categoría",
+    "value": "Valor anual",
+    "paidBy": "Lo paga",
+    "employer": "La empresa",
+    "you": "Tú"
+  },
+  "history": {
+    "title": "Historial salarial",
+    "period": "Periodo",
+    "now": "actualidad",
+    "salary": "Salario base",
+    "grade": "Nivel",
+    "reason": "Motivo",
+    "empty": "Aún no hay historial salarial."
+  },
+  "payslips": {
+    "title": "Nóminas",
+    "description": "Tus nóminas mensuales. Abre una para leerla aquí o descarga el PDF.",
+    "yearNav": "Elegir año",
+    "empty": "No hay nóminas este año",
+    "emptyText": "Las nóminas aparecen aquí tras cada cierre de nómina.",
+    "period": "Mes",
+    "gross": "Bruto",
+    "deductions": "Impuestos y Seguridad Social",
+    "net": "Neto",
+    "actions": "Acciones",
+    "view": "Ver",
+    "download": "Descargar PDF",
+    "viewerHint": "El PDF se abre con tu sesión y se muestra en tu idioma.",
+    "noInline": "Tu navegador no puede mostrar el PDF aquí. Usa el botón de descarga."
+  },
+  "bank": {
+    "title": "Cuenta bancaria",
+    "description": "Dónde se ingresa tu nómina. Un cambio necesita aprobación antes de aplicarse.",
+    "current": "Cuenta actual",
+    "pending": "Cambio pendiente",
+    "none": "No hay nada aquí.",
+    "iban": "IBAN",
+    "bankName": "Banco",
+    "holder": "Titular de la cuenta",
+    "since": "Activa desde el {{date}}",
+    "changeTitle": "Solicitar un cambio",
+    "changeHint": "Introduce la cuenta nueva. Después solo se muestran los cuatro últimos caracteres.",
+    "ibanHint": "Los espacios no importan. Ejemplo: ES91 2100 0418 4502 0005 1332",
+    "ibanInvalid": "El IBAN no es válido. Revisa los caracteres y los dígitos de control.",
+    "pendingLock": "Ya tienes un cambio pendiente de aprobación. Podrás pedir otro cuando se resuelva.",
+    "request": "Solicitar cambio",
+    "requested": "Cambio solicitado. Pasa a aprobación.",
+    "history": "Historial",
+    "historyEmpty": "No hay cuentas anteriores.",
+    "status": "Estado",
+    "validFrom": "Válida desde",
+    "validTo": "Válida hasta"
+  },
+  "hr": {
+    "logged": "Esta vista queda registrada: cada vez que abres datos de pago de alguien se guardan tu nombre, la persona y la hora.",
+    "lookupTitle": "Consulta de compensación y nómina",
+    "lookupDescription": "Elige a una persona de tu ámbito para ver su compensación o sus nóminas.",
+    "person": "Persona",
+    "compOf": "Compensación",
+    "payslipsOf": "Nóminas",
+    "compTitle": "Compensación de {{name}}",
+    "compDescription": "Salario, bonus, Total Rewards e historial.",
+    "payrollTitle": "Nóminas de {{name}}",
+    "payrollDescription": "Nóminas mensuales de esta persona.",
+    "changeTitle": "Proponer un cambio de compensación",
+    "changeHint": "Otra persona de RR. HH. tiene que aprobarlo. No puedes aprobar tu propia propuesta.",
+    "effective": "Fecha de efecto",
+    "newSalary": "Nuevo salario base ({{currency}})",
+    "salaryHint": "Usa la misma frecuencia de pago que el salario actual.",
+    "salaryInvalid": "Introduce un importe mayor que cero.",
+    "grade": "Nivel (opcional)",
+    "reason": "Motivo",
+    "choose": "Elegir...",
+    "propose": "Enviar a aprobación",
+    "proposed": "Cambio propuesto. Espera aprobación."
+  },
+  "summary": {
+    "currentSalary": "Salario actual",
+    "newSalary": "Salario nuevo",
+    "change": "Variación",
+    "grade": "Nivel",
+    "reason": "Motivo",
+    "effective": "Fecha de efecto",
+    "reveal": "Mostrar",
+    "hide": "Ocultar"
+  }
+}

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PeopleHub.Api/PeopleHub.Api.csproj" />
+    <Project Path="src/PeopleHub.Core/PeopleHub.Core.csproj" />
+    <Project Path="src/PeopleHub.Data/PeopleHub.Data.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PeopleHub.Tests/PeopleHub.Tests.csproj" />
+  </Folder>
+</Solution>

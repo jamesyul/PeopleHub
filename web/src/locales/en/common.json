@@ -1,0 +1,98 @@
+{
+  "actions": {
+    "close": "Close",
+    "retry": "Try again",
+    "back": "Back",
+    "cancel": "Cancel"
+  },
+  "skipToContent": "Skip to main content",
+  "loading": "Loading...",
+  "comingSoon": "Coming soon",
+  "placeholder": {
+    "title": "This screen is being built",
+    "body": "The data and actions for this page will appear here in a later step of the {{appName}} build."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "es": "Español"
+  },
+  "theme": {
+    "label": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "roleView": {
+    "label": "Role view",
+    "hint": "Changes your home and menu. Your access does not change.",
+    "roles": {
+      "Employee": "Employee",
+      "Manager": "Manager",
+      "Hr": "HR",
+      "AdminHris": "HRIS Admin"
+    }
+  },
+  "status": {
+    "InProgress": "In progress",
+    "Pending": "Pending",
+    "Completed": "Completed",
+    "Approved": "Approved",
+    "Done": "Done",
+    "Active": "Active",
+    "Denied": "Denied",
+    "Rejected": "Rejected",
+    "Terminated": "Terminated",
+    "Cancelled": "Cancelled",
+    "Skipped": "Skipped",
+    "SentBack": "Sent back",
+    "OnLeave": "On leave",
+    "PendingHire": "Pending hire",
+    "Draft": "Draft",
+    "Submitted": "Submitted",
+    "Returned": "Returned",
+    "PendingApproval": "Pending approval",
+    "Open": "Open",
+    "OnHold": "On hold",
+    "Filled": "Filled",
+    "Closed": "Closed",
+    "Assigned": "Assigned"
+  },
+  "diff": {
+    "caption": "Proposed changes",
+    "field": "Field",
+    "current": "Current",
+    "proposed": "Proposed",
+    "none": "No changes selected."
+  },
+  "empty": {
+    "title": "Nothing here yet"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "status": "Page {{page}} of {{pages}} ({{total}} results)",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "picker": {
+    "change": "Change",
+    "placeholder": "Type a name to search...",
+    "results": "Search results",
+    "none": "No people found."
+  },
+  "period": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "batchApprove": {
+    "title": "Approve {{count}} items",
+    "hint": "Each item is approved on its own. If one cannot be approved, the others still go through.",
+    "summary": "{{ok}} approved, {{failed}} failed.",
+    "ok": "Approved",
+    "approve": "Approve all"
+  },
+  "chart": {
+    "noData": "Nothing to show yet.",
+    "showTable": "Show data table"
+  }
+}

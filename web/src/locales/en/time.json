@@ -1,0 +1,152 @@
+{
+  "title": "Time",
+  "description": "Check in and out, review today and fix mistakes.",
+  "nav": {
+    "week": "Weekly timesheet",
+    "history": "History"
+  },
+  "form": {
+    "required": "This field is required.",
+    "cancel": "Cancel",
+    "actions": "Actions",
+    "endAfterStart": "The end must be after the start.",
+    "tooLong": "A shift cannot be longer than 16 hours.",
+    "breakTooLong": "The break must be shorter than the shift.",
+    "breakInvalid": "Enter a whole number of minutes between 0 and 600."
+  },
+  "source": {
+    "Web": "Web",
+    "Mobile": "Mobile",
+    "Manual": "Manual"
+  },
+  "punch": {
+    "title": "Punch card",
+    "statusIn": "Checked in",
+    "statusOut": "Not checked in",
+    "elapsedLabel": "Time since check-in",
+    "workedTodayLabel": "Worked today",
+    "since": "Since {{time}}",
+    "workedToday": "Worked today",
+    "checkIn": "Check in",
+    "checkOut": "Check out",
+    "retry": "Try again",
+    "forgot": "You checked in on {{date}} at {{time}} and did not check out.",
+    "forgotHint": "Set the time you really finished and give a reason. The correction is kept in the audit log.",
+    "fix": "Correct this entry",
+    "today": "Today",
+    "week": "This week",
+    "openTime": "Open time",
+    "checkedInToast": "Checked in. Have a good shift.",
+    "checkedOutToast": "Checked out. See you next time."
+  },
+  "today": {
+    "title": "Today's entries",
+    "empty": "No entries today yet. Check in to start."
+  },
+  "entry": {
+    "addTitle": "Add a manual entry",
+    "editTitle": "Edit entry",
+    "fixTitle": "Correct a forgotten check-out",
+    "hint": "Times are in your work time zone. A reason is required and is kept in the audit log.",
+    "fixHint": "Enter when you really finished. The entry becomes a manual correction.",
+    "start": "Start",
+    "end": "End",
+    "endHint": "Left empty because the check-out is missing.",
+    "break": "Break (minutes)",
+    "breakHint": "Unpaid break taken inside the shift.",
+    "note": "Note (optional)",
+    "reason": "Reason",
+    "reasonHint": "For example: forgot to check out, worked from a client site.",
+    "reasonLabel": "Reason",
+    "save": "Save entry",
+    "saved": "Entry saved.",
+    "added": "Entry added.",
+    "deleted": "Entry deleted.",
+    "inProgress": "in progress",
+    "open": "Open",
+    "worked": "{{time}} worked",
+    "breakShort": "{{minutes}} min break",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteTitle": "Delete this entry?",
+    "deleteText": "The entry {{range}} will be removed from your timesheet.",
+    "locked": "Locked: month closed or week submitted"
+  },
+  "week": {
+    "title": "Weekly timesheet",
+    "description": "Review the week, fix entries and submit it for approval.",
+    "navLabel": "Choose a week",
+    "thisWeek": "This week",
+    "gridTitle": "Hours per day",
+    "total": "Week total",
+    "locked": "Month locked",
+    "entries": "Entries",
+    "noEntries": "No entries this week.",
+    "hint": {
+      "Draft": "Not submitted yet.",
+      "Submitted": "Waiting for your manager's approval.",
+      "Approved": "Approved. This week is final.",
+      "Rejected": "Sent back. Fix the entries and submit again."
+    }
+  },
+  "submit": {
+    "button": "Submit for approval",
+    "title": "Submit this week?",
+    "text": "You are submitting {{total}} hours. You cannot edit the week until your manager decides.",
+    "confirm": "Submit week",
+    "done": "Week submitted for approval.",
+    "ready": "Your manager will be notified.",
+    "notReady": "This week cannot be submitted now (already submitted, month locked or nothing to submit)."
+  },
+  "history": {
+    "title": "Time history",
+    "description": "Hours by month. Locked months can no longer be edited.",
+    "months": "Months",
+    "locked": "Locked",
+    "open": "Open",
+    "reopened": "Reopened until {{date}}",
+    "empty": "No time recorded",
+    "emptyText": "Entries for this month will appear here.",
+    "total": "Month total",
+    "day": "Day",
+    "entries": "Entries",
+    "worked": "Worked"
+  },
+  "team": {
+    "title": "Team timesheets",
+    "description": "Status of your team's weeks. Select the submitted ones and approve them together.",
+    "empty": "Nobody to show",
+    "emptyText": "People in your scope appear here once they have time for the week.",
+    "selected": "{{count}} selected",
+    "selectAll": "Select all waiting for you ({{count}})",
+    "approve": "Approve selected",
+    "select": "Select",
+    "selectOne": "Select {{name}}",
+    "nothingToApprove": "Nothing to approve",
+    "person": "Person",
+    "status": "Status",
+    "awaitingYou": "Waiting for you",
+    "total": "Total"
+  },
+  "periods": {
+    "title": "Time periods",
+    "description": "Months lock automatically. Reopen one when a late correction is needed.",
+    "empty": "No periods",
+    "month": "Month",
+    "state": "State",
+    "locksOn": "Locks on",
+    "reopenedUntil": "Reopened until",
+    "reopen": "Reopen",
+    "reopenTitle": "Reopen {{month}}",
+    "reopenHint": "People can edit this month again until the date you choose (at most {{days}} days from today).",
+    "until": "Open until",
+    "untilPast": "The date cannot be in the past.",
+    "untilFar": "The date cannot be more than {{days}} days from today.",
+    "reason": "Reason",
+    "reopened": "Month reopened."
+  },
+  "summary": {
+    "week": "Week starting",
+    "total": "Total hours"
+  }
+}

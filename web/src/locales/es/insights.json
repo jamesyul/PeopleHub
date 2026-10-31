@@ -1,0 +1,63 @@
+{
+  "title": "Analítica",
+  "description": "Cifras de personas de tu equipo u organización. Cada gráfico tiene también una tabla de datos.",
+  "descriptionSystem": "Cómo se usa el sistema. Aquí no se muestran datos personales.",
+  "col": {
+    "value": "Valor",
+    "org": "Organización",
+    "month": "Mes",
+    "week": "Semana",
+    "expected": "Esperadas",
+    "submitted": "Enviadas",
+    "approved": "Aprobadas",
+    "sent": "Enviadas (enviadas + aprobadas)",
+    "status": "Estado",
+    "course": "Curso",
+    "stage": "Fase",
+    "process": "Proceso",
+    "entity": "Área"
+  },
+  "people": {
+    "title": "Personas",
+    "kpis": "Cifras clave",
+    "people": "Personas",
+    "active": "Activas",
+    "onLeave": "De licencia",
+    "outToday": "Fuera hoy",
+    "pendingAbsence": "Ausencias pendientes",
+    "org": "Organización",
+    "allOrgs": "Todos en mi ámbito"
+  },
+  "chart": {
+    "headcount": "Plantilla por organización",
+    "hires": "Contrataciones por mes",
+    "last12": "Últimos 12 meses",
+    "absence": "Días de ausencia por mes",
+    "absenceHint": "Días aprobados y pendientes.",
+    "compliance": "Envío de hojas de horas",
+    "complianceHint": "Personas cuya semana está enviada o aprobada, sobre las esperadas.",
+    "learning": "Estado de la formación",
+    "overdue": "Cursos obligatorios vencidos",
+    "overdueHint": "Asignaciones vencidas por curso.",
+    "nothingOverdue": "No hay nada vencido.",
+    "reviews": "Evaluaciones de desempeño: {{cycle}}",
+    "reviewsLabel": "Evaluaciones por estado",
+    "noCycle": "sin ciclo abierto",
+    "reqs": "Vacantes por estado",
+    "pipeline": "Candidatos por fase"
+  },
+  "usage": {
+    "title": "Uso del sistema",
+    "activeUsers": "Usuarios activos",
+    "lockedUsers": "Cuentas bloqueadas",
+    "pendingTasks": "Tareas abiertas",
+    "processes": "Procesos",
+    "inProgress": "En curso",
+    "completed": "Completados",
+    "denied": "Denegados",
+    "cancelled": "Cancelados",
+    "audit": "Actividad de auditoría",
+    "auditHint": "Registros de los últimos 30 días, por área.",
+    "privacy": "Esta vista solo muestra recuentos. Nunca muestra quién hizo qué."
+  }
+}

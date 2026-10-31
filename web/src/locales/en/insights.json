@@ -1,0 +1,63 @@
+{
+  "title": "Insights",
+  "description": "People numbers for your team or organization. Every chart also has a data table.",
+  "descriptionSystem": "How the system is used. No personal data is shown here.",
+  "col": {
+    "value": "Value",
+    "org": "Organization",
+    "month": "Month",
+    "week": "Week",
+    "expected": "Expected",
+    "submitted": "Submitted",
+    "approved": "Approved",
+    "sent": "Sent (submitted + approved)",
+    "status": "Status",
+    "course": "Course",
+    "stage": "Stage",
+    "process": "Process",
+    "entity": "Area"
+  },
+  "people": {
+    "title": "People",
+    "kpis": "Key numbers",
+    "people": "People",
+    "active": "Active",
+    "onLeave": "On leave",
+    "outToday": "Out today",
+    "pendingAbsence": "Pending time off",
+    "org": "Organization",
+    "allOrgs": "Everyone in my scope"
+  },
+  "chart": {
+    "headcount": "Headcount by organization",
+    "hires": "Hires by month",
+    "last12": "Last 12 months",
+    "absence": "Absence days by month",
+    "absenceHint": "Approved and pending days.",
+    "compliance": "Timesheet submission",
+    "complianceHint": "People whose week was submitted or approved, out of those expected.",
+    "learning": "Learning status",
+    "overdue": "Overdue mandatory courses",
+    "overdueHint": "Overdue assignments per course.",
+    "nothingOverdue": "Nothing is overdue.",
+    "reviews": "Performance reviews: {{cycle}}",
+    "reviewsLabel": "Reviews by status",
+    "noCycle": "no open cycle",
+    "reqs": "Requisitions by status",
+    "pipeline": "Candidates by stage"
+  },
+  "usage": {
+    "title": "System usage",
+    "activeUsers": "Active users",
+    "lockedUsers": "Locked accounts",
+    "pendingTasks": "Open tasks",
+    "processes": "Processes",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "denied": "Denied",
+    "cancelled": "Cancelled",
+    "audit": "Audit activity",
+    "auditHint": "Entries in the last 30 days, by area.",
+    "privacy": "This view shows counts only. It never shows who did what."
+  }
+}

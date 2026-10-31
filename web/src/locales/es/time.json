@@ -1,0 +1,152 @@
+{
+  "title": "Tiempo",
+  "description": "Ficha la entrada y la salida, revisa el día y corrige errores.",
+  "nav": {
+    "week": "Hoja de horas semanal",
+    "history": "Historial"
+  },
+  "form": {
+    "required": "Este campo es obligatorio.",
+    "cancel": "Cancelar",
+    "actions": "Acciones",
+    "endAfterStart": "El final debe ser posterior al inicio.",
+    "tooLong": "Un turno no puede durar más de 16 horas.",
+    "breakTooLong": "El descanso debe ser más corto que el turno.",
+    "breakInvalid": "Introduce un número entero de minutos entre 0 y 600."
+  },
+  "source": {
+    "Web": "Web",
+    "Mobile": "Móvil",
+    "Manual": "Manual"
+  },
+  "punch": {
+    "title": "Fichaje",
+    "statusIn": "Con entrada fichada",
+    "statusOut": "Sin fichar",
+    "elapsedLabel": "Tiempo desde la entrada",
+    "workedTodayLabel": "Trabajado hoy",
+    "since": "Desde las {{time}}",
+    "workedToday": "Trabajado hoy",
+    "checkIn": "Fichar entrada",
+    "checkOut": "Fichar salida",
+    "retry": "Reintentar",
+    "forgot": "Fichaste la entrada el {{date}} a las {{time}} y no fichaste la salida.",
+    "forgotHint": "Indica la hora a la que terminaste de verdad y un motivo. La corrección queda en el registro de auditoría.",
+    "fix": "Corregir este registro",
+    "today": "Hoy",
+    "week": "Esta semana",
+    "openTime": "Abrir Tiempo",
+    "checkedInToast": "Entrada fichada. Buen turno.",
+    "checkedOutToast": "Salida fichada. Hasta la próxima."
+  },
+  "today": {
+    "title": "Registros de hoy",
+    "empty": "Aún no hay registros hoy. Ficha la entrada para empezar."
+  },
+  "entry": {
+    "addTitle": "Añadir un registro manual",
+    "editTitle": "Editar registro",
+    "fixTitle": "Corregir una salida olvidada",
+    "hint": "Las horas están en tu zona horaria de trabajo. El motivo es obligatorio y queda en el registro de auditoría.",
+    "fixHint": "Indica cuándo terminaste de verdad. El registro pasa a ser una corrección manual.",
+    "start": "Inicio",
+    "end": "Fin",
+    "endHint": "Está vacío porque falta la salida.",
+    "break": "Descanso (minutos)",
+    "breakHint": "Descanso no retribuido dentro del turno.",
+    "note": "Nota (opcional)",
+    "reason": "Motivo",
+    "reasonHint": "Por ejemplo: olvidé fichar la salida, trabajé desde las instalaciones de un cliente.",
+    "reasonLabel": "Motivo",
+    "save": "Guardar registro",
+    "saved": "Registro guardado.",
+    "added": "Registro añadido.",
+    "deleted": "Registro eliminado.",
+    "inProgress": "en curso",
+    "open": "Abierto",
+    "worked": "{{time}} trabajadas",
+    "breakShort": "{{minutes}} min de descanso",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteTitle": "¿Eliminar este registro?",
+    "deleteText": "El registro {{range}} se quitará de tu hoja de horas.",
+    "locked": "Bloqueado: mes cerrado o semana enviada"
+  },
+  "week": {
+    "title": "Hoja de horas semanal",
+    "description": "Revisa la semana, corrige registros y envíala a aprobación.",
+    "navLabel": "Elegir semana",
+    "thisWeek": "Esta semana",
+    "gridTitle": "Horas por día",
+    "total": "Total de la semana",
+    "locked": "Mes bloqueado",
+    "entries": "Registros",
+    "noEntries": "No hay registros esta semana.",
+    "hint": {
+      "Draft": "Aún no enviada.",
+      "Submitted": "Esperando la aprobación de tu responsable.",
+      "Approved": "Aprobada. Esta semana es definitiva.",
+      "Rejected": "Devuelta. Corrige los registros y vuelve a enviarla."
+    }
+  },
+  "submit": {
+    "button": "Enviar a aprobación",
+    "title": "¿Enviar esta semana?",
+    "text": "Vas a enviar {{total}} horas. No podrás editar la semana hasta que tu responsable decida.",
+    "confirm": "Enviar semana",
+    "done": "Semana enviada a aprobación.",
+    "ready": "Se avisará a tu responsable.",
+    "notReady": "Esta semana no se puede enviar ahora (ya enviada, mes bloqueado o nada que enviar)."
+  },
+  "history": {
+    "title": "Historial de tiempo",
+    "description": "Horas por mes. Los meses bloqueados ya no se pueden editar.",
+    "months": "Meses",
+    "locked": "Bloqueado",
+    "open": "Abierto",
+    "reopened": "Reabierto hasta el {{date}}",
+    "empty": "Sin tiempo registrado",
+    "emptyText": "Los registros de este mes aparecerán aquí.",
+    "total": "Total del mes",
+    "day": "Día",
+    "entries": "Registros",
+    "worked": "Trabajado"
+  },
+  "team": {
+    "title": "Hojas de horas del equipo",
+    "description": "Estado de las semanas de tu equipo. Selecciona las enviadas y apruébalas juntas.",
+    "empty": "No hay nadie que mostrar",
+    "emptyText": "Las personas de tu ámbito aparecen aquí cuando tienen tiempo en la semana.",
+    "selected": "{{count}} seleccionadas",
+    "selectAll": "Seleccionar todas las pendientes de ti ({{count}})",
+    "approve": "Aprobar seleccionadas",
+    "select": "Seleccionar",
+    "selectOne": "Seleccionar a {{name}}",
+    "nothingToApprove": "Nada que aprobar",
+    "person": "Persona",
+    "status": "Estado",
+    "awaitingYou": "Pendiente de ti",
+    "total": "Total"
+  },
+  "periods": {
+    "title": "Periodos de tiempo",
+    "description": "Los meses se bloquean solos. Reabre uno cuando haga falta una corrección tardía.",
+    "empty": "No hay periodos",
+    "month": "Mes",
+    "state": "Estado",
+    "locksOn": "Se bloquea el",
+    "reopenedUntil": "Reabierto hasta",
+    "reopen": "Reabrir",
+    "reopenTitle": "Reabrir {{month}}",
+    "reopenHint": "Las personas podrán editar este mes hasta la fecha que elijas (como máximo {{days}} días desde hoy).",
+    "until": "Abierto hasta",
+    "untilPast": "La fecha no puede estar en el pasado.",
+    "untilFar": "La fecha no puede superar {{days}} días desde hoy.",
+    "reason": "Motivo",
+    "reopened": "Mes reabierto."
+  },
+  "summary": {
+    "week": "Semana que empieza el",
+    "total": "Total de horas"
+  }
+}

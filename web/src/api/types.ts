@@ -1,0 +1,117 @@
+import type { components } from './schema'
+
+/** Friendly aliases over the generated OpenAPI types (src/api/schema.d.ts, `npm run gen:api`). */
+type S = components['schemas']
+
+export type RoleName = 'Employee' | 'Manager' | 'Hr' | 'AdminHris'
+export type PermissionScope = S['ScopeKind']
+export type ThemeSetting = 'system' | 'light' | 'dark'
+export type LocaleSetting = 'en' | 'es'
+
+export type MeContext = S['MeContextResponse']
+export type PermissionGrant = S['PermissionGrantResponse']
+export type TestUser = S['TestUserResponse']
+export type LoginResponse = S['LoginResponse']
+
+export type TaskItem = S['TaskResponse']
+export type ProcessItem = S['ProcessResponse']
+export type ProcessDetail = S['ProcessDetailResponse']
+export type BpEvent = S['BpEventResponse']
+export type BpAction = S['BpAction']
+export type BatchItem = S['BatchItemResponse']
+export type BpDefinition = S['BpDefinitionResponse']
+export type InboxCount = S['InboxCountResponse']
+export type Notification = S['NotificationResponse']
+export type Delegation = S['DelegationResponse']
+export type InstanceStatus = S['InstanceStatus']
+
+export type EmployeeCard = S['EmployeeCardResponse']
+export type EmployeeDetail = S['EmployeeDetailResponse']
+export type EmployeeJob = S['EmployeeJobResponse']
+export type EmployeePrivate = S['EmployeePrivateResponse']
+export type Assignment = S['AssignmentHistoryResponse']
+export type Dependent = S['DependentResponse']
+export type DependentInput = S['DependentRequest']
+export type Org = S['OrgResponse']
+export type Lookups = S['LookupsResponse']
+export type LookupItem = S['LookupItem']
+export type PositionLookup = S['PositionLookup']
+export type HireInput = S['HireRequest']
+export type ChangeJobInput = S['ChangeJobRequest']
+export type TerminateInput = S['TerminateRequest']
+
+export type RoleDef = S['RoleResponse']
+export type UserRole = S['UserRoleResponse']
+export type GrantRoleInput = S['GrantRoleRequest']
+export type AbsenceType = S['AbsenceTypeDto']
+export type LoaType = S['LoaTypeDto']
+export type HolidayCalendar = S['HolidayCalendarResponse']
+export type Holiday = S['HolidayDto']
+export type AuditEntry = S['AuditEntryResponse']
+export type UserAccount = S['UserAccountResponse']
+
+export type TimeSource = S['TimeSource']
+export type TimeToday = S['TimeTodayResponse']
+export type TimeEntry = S['TimeEntryResponse']
+export type TimeEntryInput = S['TimeEntryRequest']
+export type Timesheet = S['TimesheetResponse']
+export type TimesheetStatus = S['TimesheetStatus']
+export type TeamTimesheet = S['TeamTimesheetResponse']
+export type TimePeriod = S['TimePeriodResponse']
+
+export type RequestableType = S['AbsenceTypeResponse']
+export type RequestableLoaType = S['LoaTypeResponse']
+export type Balance = S['BalanceResponse']
+export type AbsenceRequest = S['AbsenceRequestResponse']
+export type AbsenceRequestInput = S['AbsenceRequestBody']
+export type AbsencePreview = S['AbsencePreviewResponse']
+export type TeamCalendarRow = S['TeamCalendarRowResponse']
+export type TeamCalendarItem = S['TeamCalendarItemResponse']
+export type Loa = S['LoaResponse']
+export type LoaInput = S['LoaBody']
+export type LoaStatus = S['LoaStatus']
+export type Attachment = S['AttachmentResponse']
+export type BalanceAdjustInput = S['BalanceAdjustBody']
+
+export type CompSummary = S['CompensationSummaryResponse']
+export type CompRow = S['CompensationRowResponse']
+export type RewardItem = S['RewardItemResponse']
+export type BonusItem = S['BonusResponse']
+export type EmployeeComp = S['EmployeeCompensationResponse']
+export type CompChangeInput = S['CompChangeRequest']
+export type Payslip = S['PayslipResponse']
+export type BankAccounts = S['BankAccountsResponse']
+export type BankAccount = S['BankAccountResponse']
+export type BankChangeInput = S['BankChangeRequest']
+
+export type CourseAssignment = S['CourseAssignmentResponse']
+export type TeamLearningRow = S['TeamLearningRowResponse']
+export type Course = S['CourseResponse']
+export type CourseInput = S['CourseBody']
+export type AssignCoursesInput = S['AssignCoursesBody']
+
+export type ReviewCycle = S['ReviewCycleResponse']
+export type CycleInput = S['CycleBody']
+export type Review = S['ReviewResponse']
+export type ReviewGoal = S['ReviewGoalResponse']
+export type ReviewStatus = S['ReviewStatus']
+export type SelfReviewInput = S['SelfReviewBody']
+export type ManagerReviewInput = S['ManagerReviewBody']
+
+export type JobPosting = S['JobPostingResponse']
+export type Requisition = S['RequisitionResponse']
+export type RequisitionInput = S['RequisitionBody']
+export type JobApplication = S['ApplicationResponse']
+export type ApplicationStage = S['ApplicationStage']
+export type CandidateInput = S['CandidateBody']
+export type HireCandidateInput = S['HireCandidateBody']
+
+export type Insights = S['InsightsResponse']
+export type CountItem = S['CountItem']
+export type Usage = S['UsageResponse']
+
+export type WeekCompliance = S['WeekCompliance']
+
+export const ROLE_NAMES: readonly RoleName[] = ['Employee', 'Manager', 'Hr', 'AdminHris']
+export const isRoleName = (v: string): v is RoleName =>
+  (ROLE_NAMES as readonly string[]).includes(v)

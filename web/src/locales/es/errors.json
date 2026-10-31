@@ -1,0 +1,158 @@
+{
+  "api": {
+    "auth": {
+      "invalid_credentials": "Usuario o contraseña incorrectos.",
+      "locked": "Esta cuenta está bloqueada. Contacta con tu administrador.",
+      "unauthorized": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+      "forbidden": "No tienes permiso para hacer esto.",
+      "wrong_password": "La contraseña actual no es correcta."
+    },
+    "network": {
+      "unreachable": "No se puede conectar con el servidor. Revisa tu conexión e inténtalo de nuevo."
+    },
+    "unknown": "Algo ha salido mal. Inténtalo de nuevo.",
+    "http": {
+      "not_found": "No hemos encontrado lo que pedías.",
+      "too_many": "Demasiadas peticiones. Espera un momento e inténtalo de nuevo."
+    },
+    "bp": {
+      "self_approval": "No puedes aprobar tu propia solicitud. Pasa al siguiente aprobador.",
+      "comment_required": "Hace falta un comentario para denegar o devolver.",
+      "task_not_pending": "Esta tarea ya la ha gestionado otra persona.",
+      "task_not_found": "La tarea ya no existe.",
+      "not_assignee": "Esta tarea no está asignada a ti.",
+      "instance_not_found": "El proceso ya no existe.",
+      "instance_not_in_progress": "Este proceso ya no está en curso.",
+      "invalid_action": "Esa acción no es válida para esta tarea.",
+      "definition_not_found": "No se encontró la definición del proceso."
+    },
+    "hcm": {
+      "position_not_open": "Ese puesto ya no está abierto.",
+      "position_not_found": "No se encontró el puesto.",
+      "process_already_open": "Ya hay un proceso en curso para esta persona.",
+      "employee_not_found": "No se encontró al empleado.",
+      "employee_not_active": "El empleado no está activo.",
+      "cannot_terminate_self": "No puedes darte de baja a ti mismo.",
+      "hire_date_too_old": "La fecha de alta es demasiado antigua.",
+      "no_assignment_on_date": "El empleado no tiene puesto en esa fecha.",
+      "org_out_of_scope": "Esa organización está fuera de tu alcance."
+    },
+    "effective_dating": {
+      "later_row_exists": "Ya existe un cambio posterior a esta fecha. Elige una fecha posterior."
+    },
+    "admin": {
+      "self_grant": "No puedes cambiar tus propios roles.",
+      "code_exists": "Ese código ya existe.",
+      "duplicate_holiday": "La misma fecha aparece dos veces en la lista de festivos.",
+      "not_found": "No se encontró el elemento."
+    },
+    "concurrency": {
+      "conflict": "Otra persona ha cambiado esto al mismo tiempo. Recarga e inténtalo de nuevo."
+    },
+    "validation": {
+      "failed": "Revisa los datos que has introducido."
+    },
+    "delegation": {
+      "self": "No puedes delegar en ti mismo.",
+      "invalid_range": "La fecha de fin debe ser igual o posterior a la de inicio.",
+      "delegate_not_active": "El delegado no es un empleado activo."
+    },
+    "db": {
+      "reference_not_found": "Uno de los elementos seleccionados ya no existe. Recarga e inténtalo de nuevo."
+    },
+    "time": {
+      "already_checked_in": "Ya has fichado la entrada. Ficha antes la salida.",
+      "not_checked_in": "No has fichado la entrada.",
+      "shift_too_long": "Este turno dura más de 16 horas, así que no se puede cerrar con una salida. Corrige el registro con la hora real de fin y un motivo.",
+      "invalid_range": "Las horas no son válidas: el fin debe ser posterior al inicio, el descanso más corto que el turno y el turno de 16 horas como máximo.",
+      "in_future": "La hora de fin no puede estar en el futuro.",
+      "overlap": "Este registro se solapa con otro tuyo.",
+      "period_locked": "Ese mes está bloqueado. Pide a RR. HH. que lo reabra.",
+      "week_submitted": "Esa semana ya se envió, así que sus registros no pueden cambiar.",
+      "open_entry": "Hay un registro sin salida en esa semana. Ciérralo o corrígelo antes de enviar.",
+      "invalid_week": "La semana debe empezar en lunes.",
+      "week_not_started": "No puedes enviar una semana que aún no ha empezado.",
+      "invalid_source": "El origen del fichaje no es válido.",
+      "entry_not_found": "El registro ya no existe.",
+      "period_not_locked": "Ese mes no está bloqueado, así que no hay nada que reabrir."
+    },
+    "absence": {
+      "type_not_found": "Ese tipo de ausencia no está disponible.",
+      "invalid_range": "Las fechas no son válidas. El fin no puede ser anterior al inicio (las vistas de calendario se limitan a 62 días).",
+      "cross_year": "Una solicitud debe quedar dentro de un año natural. Divídela en dos.",
+      "no_working_days": "No hay días laborables en ese rango.",
+      "insufficient_balance": "No tienes saldo suficiente para esta solicitud.",
+      "overlap": "Ya tienes una solicitud o licencia en alguno de estos días.",
+      "request_not_found": "La solicitud ya no existe.",
+      "cannot_cancel": "Esta solicitud ya no se puede cancelar.",
+      "loa_not_found": "La licencia ya no existe.",
+      "loa_not_active": "La licencia no está activa, así que no se puede registrar la reincorporación.",
+      "self_adjust": "No puedes ajustar tu propio saldo."
+    },
+    "attachment": {
+      "too_large": "El archivo supera los 5 MB.",
+      "too_many": "Este elemento ya tiene el máximo de archivos.",
+      "invalid_type": "Solo se aceptan archivos PDF, PNG y JPEG.",
+      "not_found": "No se encontró el archivo.",
+      "locked": "Los archivos solo se pueden cambiar mientras la solicitud está pendiente."
+    },
+    "pay": {
+      "invalid_iban": "El IBAN no es válido.",
+      "bank_change_pending": "Ya hay un cambio de cuenta bancaria pendiente de aprobación.",
+      "payslip_not_found": "No se encontró la nómina."
+    },
+    "comp": {
+      "self_change": "No puedes cambiar tu propia compensación.",
+      "no_current_salary": "Esta persona no tiene un salario actual que cambiar.",
+      "change_pending": "Ya hay un cambio de compensación pendiente de aprobación."
+    },
+    "learning": {
+      "course_not_found": "No se encontró el curso.",
+      "due_in_past": "La fecha límite no puede estar en el pasado.",
+      "assignment_not_found": "No se encontró la asignación del curso.",
+      "already_completed": "Este curso ya está completado.",
+      "no_targets": "Elige al menos una persona o una organización con personas activas."
+    },
+    "performance": {
+      "invalid_dates": "Las fechas no son válidas: cada plazo no puede ser anterior al anterior.",
+      "cycle_open": "Ya hay un ciclo de evaluación abierto.",
+      "review_not_found": "No se encontró la evaluación.",
+      "self_submitted": "La autoevaluación ya se envió.",
+      "weights_not_100": "Los pesos de los objetivos deben sumar 100 %.",
+      "goal_not_found": "Uno de los objetivos ya no existe.",
+      "self_not_submitted": "La persona aún no ha enviado su autoevaluación.",
+      "manager_submitted": "La evaluación del responsable ya se envió.",
+      "rating_required": "Valora todos los objetivos y da una valoración global antes de enviar.",
+      "not_ready_to_share": "La evaluación del responsable debe enviarse antes de poder compartirse.",
+      "cycle_closed": "Este ciclo de evaluación está cerrado.",
+      "cycle_not_found": "No se encontró el ciclo de evaluación."
+    },
+    "recruiting": {
+      "requisition_not_found": "No se encontró la vacante.",
+      "not_draft": "Solo se puede cambiar o enviar una vacante en borrador.",
+      "own_requisition": "No puedes presentarte a tu propia vacante.",
+      "posting_closed": "Esta oferta está cerrada.",
+      "already_applied": "Ya te has inscrito en este puesto.",
+      "invalid_stage": "El candidato no puede pasar a esa fase.",
+      "not_at_offer": "Solo se puede contratar a un candidato en fase de Oferta de una vacante abierta.",
+      "birth_date_required": "La fecha de nacimiento es obligatoria para contratar a un candidato externo.",
+      "internal_applies_itself": "Un candidato interno se inscribe él mismo desde la página de empleo interno.",
+      "application_not_found": "No se encontró la candidatura.",
+      "hiring_manager_invalid": "El responsable de contratación no es válido para este puesto."
+    }
+  },
+  "forbidden": {
+    "title": "No tienes acceso a esta página",
+    "body": "Tus roles no incluyen el permiso necesario para esta página. Si crees que es un error, contacta con tu administrador HRIS.",
+    "home": "Ir al inicio"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "La página que buscas no existe o se ha movido.",
+    "home": "Ir al inicio"
+  },
+  "boundary": {
+    "title": "Algo ha salido mal",
+    "body": "Un error inesperado ha detenido esta pantalla. Puedes reintentar o volver al inicio."
+  }
+}

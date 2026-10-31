@@ -1,0 +1,130 @@
+{
+  "title": "Inbox",
+  "description": "Tasks waiting for you, your history, notifications and the requests you started.",
+  "tab": {
+    "actions": "Actions",
+    "archive": "Archive",
+    "notifications": "Notifications",
+    "requests": "My requests"
+  },
+  "empty": {
+    "actions": "You are all caught up",
+    "actionsText": "New approvals and to-dos will show up here.",
+    "archive": "No archived tasks",
+    "archiveText": "Tasks you have acted on will be listed here.",
+    "notifications": "No notifications",
+    "notificationsText": "Updates about your requests and tasks appear here.",
+    "requests": "No requests yet",
+    "requestsText": "Hires and job changes you start will be tracked here."
+  },
+  "action": {
+    "Approve": "Approve",
+    "Deny": "Deny",
+    "SendBack": "Send back",
+    "Done": "Mark as done"
+  },
+  "comment": {
+    "label": "Comment",
+    "hint": "Required to deny or send back.",
+    "required": "Write a comment to deny or send back."
+  },
+  "row": {
+    "from": "from {{name}}",
+    "effective": "effective {{date}}",
+    "overdue": "Overdue",
+    "due": "Due {{date}}",
+    "delegated": "Delegated to you",
+    "started": "Started {{date}}"
+  },
+  "batch": {
+    "select": "Select task for {{name}}",
+    "selectAll": "Select all",
+    "mixed": "Select only approvals or only to-dos.",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "title_one": "{{action}} {{count}} task",
+    "title_other": "{{action}} {{count}} tasks",
+    "hint": "The same comment is applied to every selected task.",
+    "resultsHint": "Result for each task:",
+    "ok": "done",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "drawer": {
+    "title": "Request details",
+    "description": "Summary, steps and history of this request.",
+    "subject": "About {{name}}",
+    "initiator": "requested by {{name}}",
+    "summary": "Summary",
+    "steps": "Steps",
+    "timeline": "History",
+    "decide": "Your decision",
+    "cancel": "Cancel request"
+  },
+  "event": {
+    "Started": "Request started",
+    "StepAssigned": "Step assigned",
+    "Approved": "Approved",
+    "Denied": "Denied",
+    "SentBack": "Sent back",
+    "Resubmitted": "Resubmitted",
+    "Delegated": "Delegated",
+    "Cancelled": "Cancelled",
+    "Completed": "Completed",
+    "Reassigned": "Reassigned",
+    "Skipped": "Step skipped"
+  },
+  "definition": {
+    "hcm.hire": "Hire",
+    "hcm.change_job": "Change job",
+    "hcm.terminate": "Termination",
+    "time.timesheet": "Timesheet",
+    "absence.time_off": "Time off",
+    "absence.loa": "Leave of absence",
+    "payroll.bank_account": "Bank account change",
+    "comp.change": "Compensation change",
+    "recruiting.requisition": "Requisition"
+  },
+  "notification": {
+    "bp": {
+      "task_assigned": "New task: {{definition}}",
+      "completed": "Your request was completed: {{definition}}",
+      "denied": "Your request was denied: {{definition}}"
+    }
+  },
+  "notifications": {
+    "readAll": "Mark all as read",
+    "unread": "New"
+  },
+  "toast": {
+    "done": "Task {{action}}.",
+    "cancelled": "Request cancelled."
+  },
+  "field": {
+    "position": "Position",
+    "org": "Organization",
+    "manager": "Manager",
+    "costCenter": "Cost center",
+    "location": "Location",
+    "fte": "FTE (0-1)",
+    "effectiveDate": "Effective date",
+    "reason": "Reason",
+    "hireDate": "Hire date",
+    "workerType": "Worker type",
+    "name": "Name",
+    "birthDate": "Birth date",
+    "terminationDate": "Last working day"
+  },
+  "reason": {
+    "Hire": "Hire",
+    "Promotion": "Promotion",
+    "Transfer": "Transfer",
+    "ManagerChange": "Manager change",
+    "WorkingTimeChange": "Working time change",
+    "Resignation": "Resignation",
+    "Dismissal": "Dismissal",
+    "EndOfContract": "End of contract",
+    "Retirement": "Retirement",
+    "Other": "Other"
+  }
+}

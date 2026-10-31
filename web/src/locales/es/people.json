@@ -1,0 +1,172 @@
+{
+  "directory": {
+    "title": "Directorio de personas",
+    "description": "Encuentra a tus compañeros por nombre, puesto u organización.",
+    "search": "Buscar",
+    "searchHint": "Nombre, puesto, correo...",
+    "org": "Organización",
+    "location": "Ubicación",
+    "all": "Todas",
+    "view": "Vista",
+    "cards": "Tarjetas",
+    "list": "Lista",
+    "count_one": "{{count}} persona",
+    "count_many": "{{count}} personas",
+    "count_other": "{{count}} personas",
+    "empty": "No se encontró a nadie",
+    "emptyText": "Cambia la búsqueda o los filtros."
+  },
+  "person": {
+    "title": "Empleado"
+  },
+  "org": {
+    "title": "Organigrama",
+    "description": "Explora la estructura de la organización y sus miembros.",
+    "tree": "Organizaciones",
+    "empty": "No hay organizaciones",
+    "expand": "Expandir {{name}}",
+    "collapse": "Contraer {{name}}",
+    "lead": "Responsable",
+    "subOrgs": "Suborganizaciones",
+    "members_one": "{{count}} miembro",
+    "members_many": "{{count}} miembros",
+    "members_other": "{{count}} miembros",
+    "membersTitle": "Miembros",
+    "noMembers": "Esta organización no tiene miembros"
+  },
+  "team": {
+    "title": "Mi equipo",
+    "description": "Tus subordinados directos e indirectos. Puedes solicitar cambios de puesto para ellos.",
+    "empty": "Sin personas a cargo",
+    "emptyText": "Las personas que dependen de ti aparecerán aquí.",
+    "requestChange": "Solicitar cambio de puesto",
+    "requestHint": "El cambio se envía a aprobación y entra en vigor en la fecha que elijas.",
+    "direct": "Directo",
+    "indirect": "Indirecto"
+  },
+  "form": {
+    "required": "Este campo es obligatorio.",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "yes": "Sí",
+    "no": "No",
+    "actions": "Acciones",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "choose": "Elige...",
+    "delete": "Eliminar",
+    "fteHint": "Un número mayor que 0 y hasta 1 (por ejemplo 0,8).",
+    "fteRange": "Introduce un número mayor que 0 y hasta 1."
+  },
+  "reason": {
+    "Hire": "Contratación",
+    "Promotion": "Promoción",
+    "Transfer": "Traslado",
+    "ManagerChange": "Cambio de responsable",
+    "WorkingTimeChange": "Cambio de jornada",
+    "Resignation": "Dimisión",
+    "Dismissal": "Despido",
+    "EndOfContract": "Fin de contrato",
+    "Retirement": "Jubilación",
+    "Other": "Otro"
+  },
+  "workerType": {
+    "Employee": "Empleado",
+    "Contractor": "Autónomo",
+    "Intern": "Becario"
+  },
+  "col": {
+    "name": "Nombre",
+    "title": "Puesto",
+    "org": "Organización",
+    "location": "Ubicación",
+    "email": "Correo",
+    "status": "Estado",
+    "relation": "Relación"
+  },
+  "me": {
+    "title": "Mi perfil"
+  },
+  "profile": {
+    "manager": "Responsable",
+    "tabs": "Secciones del perfil",
+    "limited": "Puedes ver el perfil básico de esta persona."
+  },
+  "tab": {
+    "job": "Puesto",
+    "personal": "Personal",
+    "dependents": "Familiares",
+    "history": "Historial"
+  },
+  "actions": {
+    "changeJob": "Cambiar puesto",
+    "terminate": "Dar de baja",
+    "compensation": "Compensación",
+    "payslips": "Nóminas"
+  },
+  "asOf": {
+    "label": "Ver a fecha de",
+    "hint": "Muestra el puesto en esa fecha.",
+    "reset": "Volver a hoy",
+    "banner": "Mostrando la situación a fecha de {{date}}."
+  },
+  "job": {
+    "employeeNumber": "Nº de empleado",
+    "position": "Puesto",
+    "org": "Organización",
+    "manager": "Responsable",
+    "location": "Ubicación",
+    "costCenter": "Centro de coste",
+    "workerType": "Tipo de trabajador",
+    "fte": "Jornada",
+    "hireDate": "Fecha de alta",
+    "terminationDate": "Fecha de baja",
+    "effectiveFrom": "Vigente desde",
+    "reports": "Equipo directo",
+    "noReports": "Sin personas a cargo."
+  },
+  "personal": {
+    "legalName": "Nombre legal",
+    "birthDate": "Fecha de nacimiento",
+    "phone": "Teléfono personal",
+    "email": "Correo de trabajo"
+  },
+  "contact": {
+    "edit": "Editar datos de contacto",
+    "title": "Datos de contacto",
+    "description": "Solo tú puedes cambiarlos.",
+    "preferredName": "Nombre preferido",
+    "preferredHint": "Déjalo vacío para usar tu nombre legal.",
+    "phone": "Teléfono personal",
+    "saved": "Datos de contacto guardados."
+  },
+  "dependents": {
+    "add": "Añadir familiar",
+    "edit": "Editar familiar",
+    "description": "Familiares que ve RR. HH. para los beneficios.",
+    "firstName": "Nombre",
+    "lastName": "Apellidos",
+    "name": "Nombre",
+    "relationship": "Parentesco",
+    "birthDate": "Fecha de nacimiento",
+    "beneficiary": "Beneficiario",
+    "saved": "Familiar guardado.",
+    "deleted": "Familiar eliminado.",
+    "empty": "No hay familiares registrados",
+    "editNamed": "Editar a {{name}}",
+    "deleteNamed": "Eliminar a {{name}}",
+    "deleteTitle": "¿Eliminar familiar?",
+    "deleteText": "{{name}} se quitará de tu ficha."
+  },
+  "relationship": {
+    "Spouse": "Cónyuge",
+    "Child": "Hijo/a",
+    "Other": "Otro"
+  },
+  "history": {
+    "empty": "Sin historial de puestos",
+    "current": "Actual",
+    "future": "Futuro",
+    "open": "abierto"
+  }
+}

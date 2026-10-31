@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "inbox": "Inbox",
+    "me": "My profile",
+    "delegations": "Delegations",
+    "people": "People directory",
+    "org": "Organization chart",
+    "team": "My team",
+    "hire": "Hire employee",
+    "processes": "Processes",
+    "roles": "Security roles",
+    "absenceTypes": "Absence types",
+    "calendars": "Holiday calendars",
+    "adminProcesses": "Process definitions",
+    "audit": "Audit log",
+    "users": "User accounts",
+    "time": "Time",
+    "timeOff": "Time Off",
+    "pay": "Pay",
+    "compensation": "Compensation",
+    "learning": "Learning",
+    "performance": "Performance",
+    "recruiting": "Recruiting",
+    "insights": "Insights",
+    "teamTime": "Team timesheets",
+    "teamAbsence": "Team absence",
+    "hrAbsence": "Absence admin",
+    "hrPeriods": "Time periods",
+    "jobs": "Internal jobs",
+    "teamLearning": "Team learning",
+    "teamPerformance": "Team reviews",
+    "hrCompensation": "Compensation and payroll",
+    "hrLearning": "Course catalog",
+    "hrPerformance": "Review cycles"
+  },
+  "sections": {
+    "work": "My work",
+    "people": "People",
+    "hr": "HR",
+    "admin": "Administration",
+    "soon": "More modules"
+  },
+  "topbar": {
+    "home": "{{appName}} home",
+    "appMenu": "Apps",
+    "search": "Search people and pages",
+    "searchHint": "Search...",
+    "inbox": "Inbox",
+    "inboxCount_one": "Inbox, {{count}} pending task",
+    "inboxCount_other": "Inbox, {{count}} pending tasks",
+    "account": "Account menu"
+  },
+  "menu": {
+    "title": "All apps",
+    "description": "Choose where you want to go.",
+    "preferences": "Preferences"
+  },
+  "palette": {
+    "title": "Search",
+    "description": "Search pages and people. Use the arrow keys to move and Enter to open.",
+    "placeholder": "Type to search...",
+    "empty": "No results found.",
+    "pages": "Pages",
+    "people": "People",
+    "searchPeople": "Search people for \"{{q}}\""
+  },
+  "profile": {
+    "myProfile": "My profile",
+    "delegations": "Delegations",
+    "signOut": "Sign out"
+  },
+  "tabs": {
+    "label": "Main navigation",
+    "home": "Home",
+    "time": "Time",
+    "inbox": "Inbox",
+    "menu": "Menu"
+  },
+  "footer": "{{appName}} is a learning project. All data is fake.",
+  "context": {
+    "loading": "Loading your workspace...",
+    "error": "We could not load your workspace.",
+    "mockBanner": "Mock API active"
+  }
+}

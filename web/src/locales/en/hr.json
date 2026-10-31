@@ -1,0 +1,111 @@
+{
+  "newEmployee": {
+    "title": "Hire an employee"
+  },
+  "processes": {
+    "title": "Processes"
+  },
+  "field": {
+    "position": "Position",
+    "org": "Organization",
+    "manager": "Manager",
+    "costCenter": "Cost center",
+    "location": "Location",
+    "fte": "FTE (0-1)",
+    "effectiveDate": "Effective date",
+    "reason": "Reason",
+    "hireDate": "Hire date",
+    "workerType": "Worker type",
+    "name": "Name",
+    "birthDate": "Birth date",
+    "terminationDate": "Last working day"
+  },
+  "form": {
+    "required": "This field is required.",
+    "cancel": "Cancel",
+    "save": "Save",
+    "yes": "Yes",
+    "no": "No",
+    "actions": "Actions",
+    "back": "Back",
+    "next": "Next",
+    "choose": "Choose...",
+    "delete": "Delete",
+    "fteHint": "A number above 0 and up to 1 (for example 0.8).",
+    "fteRange": "Enter a number above 0 and up to 1."
+  },
+  "reason": {
+    "Hire": "Hire",
+    "Promotion": "Promotion",
+    "Transfer": "Transfer",
+    "ManagerChange": "Manager change",
+    "WorkingTimeChange": "Working time change",
+    "Resignation": "Resignation",
+    "Dismissal": "Dismissal",
+    "EndOfContract": "End of contract",
+    "Retirement": "Retirement",
+    "Other": "Other"
+  },
+  "workerType": {
+    "Employee": "Employee",
+    "Contractor": "Contractor",
+    "Intern": "Intern"
+  },
+  "hire": {
+    "description": "Start a hire. It goes to HR for approval before the employee is created.",
+    "steps": "Hire steps",
+    "step": {
+      "person": "Person",
+      "job": "Job",
+      "placement": "Placement",
+      "review": "Review"
+    },
+    "firstName": "Legal first name",
+    "lastName": "Legal last name",
+    "preferredName": "Preferred name (optional)",
+    "birthDate": "Birth date",
+    "birthFuture": "The birth date cannot be in the future.",
+    "openOnly": "Only open positions of the organization are listed.",
+    "noOpenPositions": "This organization has no open positions.",
+    "managerHint": "Optional. Leave empty to use the organization lead.",
+    "name": "Name",
+    "submit": "Submit hire for approval",
+    "submitted": "Hire submitted for approval."
+  },
+  "changeJob": {
+    "title": "Change job",
+    "description": "Effective-dated change of position, organization, manager or working time.",
+    "hint": "Only fill in what changes. Empty fields keep their current value.",
+    "noChange": "No change",
+    "positionHint": "Only open positions are listed.",
+    "nothing": "Change at least one field.",
+    "preview": "Before and after",
+    "submit": "Submit change for approval",
+    "submitted": "Job change submitted for approval."
+  },
+  "terminate": {
+    "title": "Terminate employee",
+    "description": "Ends the employment on the last working day you choose.",
+    "warning": "This starts a termination process. The employee keeps access until it is approved and the date arrives.",
+    "date": "Last working day",
+    "dateHint": "The employment ends at the end of this day.",
+    "submit": "Submit termination for approval",
+    "submitted": "Termination submitted for approval."
+  },
+  "monitor": {
+    "description": "All processes you can see. Cancel or reassign the ones in progress.",
+    "status": "Status",
+    "all": "All statuses",
+    "process": "Process",
+    "subject": "Employee",
+    "initiator": "Started by",
+    "started": "Started",
+    "view": "View",
+    "empty": "No processes found",
+    "reassign": "Reassign",
+    "reassignHint": "Choose who takes over the pending task.",
+    "newAssignee": "New assignee",
+    "noPending": "There is no pending task to reassign.",
+    "reassigned": "Task reassigned."
+  }
+}
